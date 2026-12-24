@@ -1,1 +1,1 @@
-window.LMS_API_URL = 'https://lms-pjok-api-proxy.afriadi443.workers.dev';
+https://script.google.com/macros/s/AKfycbwXRrX7g1ri_VoRoD0zRSzMa9YsGVpMMKsWvmJDokbQ0wbHqIsM9ojcaI141rcnXCwOCQ/exec
